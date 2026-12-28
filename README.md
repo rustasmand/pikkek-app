@@ -26,9 +26,9 @@ The Captain, First Officer, and Flight Attendant have already taken their seats 
 
 📥 Download & Install
 
-* **Android (Google Play):** [Download on Google Play](https://play.google.com/store/apps/details?id=com.asmand.retirementday)
+* **Android (Google Play):** [Download on Google Play](https://play.google.com/store/apps/details?id=ru.rustasmand.pikkek)
 * **Android (RuStore):** [Download on RuStore] (https://www.rustore.ru/catalog/app/)
-* **Android (Huawei AppGallery):** [Download on AppGallery](https://appgallery.huawei.com/#/app/C117876593)
+* **Android (Huawei AppGallery):** [Download on AppGallery] (https://appgallery.huawei.com/#/app/)
 * **Windows (`.exe` / `.msi`), macOS (`.dmg`), Linux (`.deb`):** [Download Latest Release on GitHub](https://github.com/rustasmand/pikkek-app/releases)
 
 ⚠️ Important Information
@@ -61,9 +61,9 @@ Fasten your seatbelts and return your seatbacks to the upright position — we a
 
 📥 Скачать и установить
 
-* **Android (Google Play):**  [Скачать в Google Play](https://play.google.com/store/apps/details?id=com.asmand.retirementday)
-* **Android (RuStore):** [Скачать в RuStore](https://www.rustore.ru/catalog/app/com.asmand.retirementday)
-* **Android (Huawei AppGallery):**  [Скачать в AppGallery](https://appgallery.huawei.com/#/app/C117876593)
+* **Android (Google Play):**  [Скачать в Google Play](https://play.google.com/store/apps/details?id=ru.rustasmand.pikkek)
+* **Android (RuStore):** [Скачать в RuStore] (https://www.rustore.ru/catalog/app)
+* **Android (Huawei AppGallery):**  [Скачать в AppGallery] (https://appgallery.huawei.com/#/app/)
 * **Windows (`.exe` / `.msi`), macOS (`.dmg`), Linux (`.deb`):** [Скачать последний релиз на GitHub](https://github.com/rustasmand/pikkek-app/releases)
 
 ⚠️ Важная информация
