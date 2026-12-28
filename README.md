@@ -1,7 +1,7 @@
 Krutoe PikKek (Крутое ПикКек) ✈️
 
 Retro-aviation humor aggregator, meme feed & offline "Black Box" for Android, iOS, Windows, macOS, and Linux.
-[🇷🇺 Русская версия ниже](#🇷🇺-крутое-пиккек-—-юмористический-агрегатор-(борт-«бройлер-747»))
+[🇷🇺 Русская версия ниже](#ru-крутое-пиккек---юмористический-агрегатор-(борт-«бройлер-747»))
 
 🇬🇧 English
 
@@ -36,7 +36,7 @@ The Captain, First Officer, and Flight Attendant have already taken their seats 
 This application is an independent fan-made humor aggregator inspired by classic aviation comedy aesthetics and is not an official product of any television networks, brands, or third-party media outlets. All content is fetched from open public feeds with attribution links to the original publications.
 Fasten your seatbelts and return your seatbacks to the upright position — we are ready for takeoff!
 
-🇷🇺 Крутое ПикКек — Юмористический агрегатор (Борт «Бройлер-747»)
+🇷🇺 Крутое ПикКек - Юмористический агрегатор (Борт «Бройлер-747»)
 
 Добро пожаловать на борт лайнера «Бройлер-747»!
 «Крутое ПикКек» — это бесплатное фанатское юмористическое приложение-агрегатор в фирменной ретро-авиационной стилистике, созданное для тех, кто любит свежие мемы, жизненные анекдоты, иронию и хороший юмор без бесконечного информационного шума.
