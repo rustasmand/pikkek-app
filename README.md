@@ -1,7 +1,7 @@
 Krutoe PikKek (Крутое ПикКек) ✈️
 
 Retro-aviation humor aggregator, meme feed & offline "Black Box" for Android, iOS, Windows, macOS, and Linux.
-[🇷🇺 Русская версия ниже](#ru-крутое-пиккек---юмористический-агрегатор)
+[🇷🇺 Русская версия ниже](#ru-крутое-пиккек-юмористический-агрегатор)
 
 🇬🇧 English
 
