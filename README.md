@@ -1,7 +1,7 @@
 Krutoe PikKek (Крутое ПикКек) ✈️
 
 Retro-aviation humor aggregator, meme feed & offline "Black Box" for Android, iOS, Windows, macOS, and Linux.
-[🇷🇺 Русская версия ниже](#-ru-крутое-пиккек--юмористический-агрегатор)
+[🇷🇺 Русская версия ниже](#-🇷🇺-Крутое-ПикКек--Юмористический-агрегатор)
 
 ## 🇬🇧 English
 
@@ -35,6 +35,8 @@ The Captain, First Officer, and Flight Attendant have already taken their seats 
 
 This application is an independent fan-made humor aggregator inspired by classic aviation comedy aesthetics and is not an official product of any television networks, brands, or third-party media outlets. All content is fetched from open public feeds with attribution links to the original publications.
 Fasten your seatbelts and return your seatbacks to the upright position — we are ready for takeoff!
+
+---
 
 ## 🇷🇺 Крутое ПикКек—Юмористический агрегатор
 
